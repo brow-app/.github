@@ -1,7 +1,7 @@
 <h1 align="center">brow</h1>
 
 <p align="center">
-  A calm browser for your Mac, for everyone who misses Arc.<br>
+  A calm browser for your Mac, worth a second look.<br>
   Free and open source, built on <a href="https://github.com/imputnet/helium">Helium</a>.
 </p>
 
